@@ -1,4 +1,4 @@
-# Ultimate Swift Code Style Guidelines
+# Ultimate Swift Code Style (Guidelines)
 
 The main purpose of these guidelines is to determine specific rules following which may make one's code having a unified style – which improves readability and maintainability, hence less fallibility. Most of the other existing similar guidelines don't provide exhaustive requirements on any code style aspect, or aren't sufficiently accurate, or have their own purposes which don't correlate with the general software development. This document is a try to create one that does.
 
